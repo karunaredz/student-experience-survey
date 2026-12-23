@@ -1,0 +1,23 @@
+"variable","level","invited","response_rate"
+"stratum","Arts PG",800,0.31
+"stratum","Arts UG",800,0.31875
+"stratum","Business PG",800,0.335
+"stratum","Business UG",800,0.2975
+"stratum","Education PG",800,0.2925
+"stratum","Education UG",800,0.2925
+"stratum","Engineering PG",800,0.27125
+"stratum","Engineering UG",800,0.25
+"stratum","Health PG",800,0.38375
+"stratum","Health UG",800,0.34375
+"stratum","Science PG",800,0.31625
+"stratum","Science UG",800,0.29625
+"residency","Domestic",7503,0.33879781420765
+"residency","International",2097,0.202193609918932
+"load","Full-time",6983,0.33853644565373
+"load","Part-time",2617,0.2300343905235
+"age_group","20-24",3853,0.306773942382559
+"age_group","25-34",2604,0.318740399385561
+"age_group","35+",1367,0.334308705193855
+"age_group","Under 20",1776,0.279842342342342
+"first_year","FALSE",7847,0.320886963170638
+"first_year","TRUE",1753,0.255561893896178

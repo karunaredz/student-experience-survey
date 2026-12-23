@@ -1,0 +1,63 @@
+{
+  "simulation": {
+    "seed": 20261223,
+    "population": 32000,
+    "invited": 9600,
+    "respondents": 2966,
+    "response_rate": 0.308958333333333,
+    "comments": 1701,
+    "response_on_belonging": 0.15
+  },
+  "invited": 9600,
+  "respondents": 2966,
+  "response_rate": 0.308958333333333,
+  "cfa_fit": {
+    "chisq.scaled": 97.2522970876364,
+    "df": 98,
+    "pvalue.scaled": 0.502342291846714,
+    "cfi.scaled": 1,
+    "tli.scaled": 1.00003584298283,
+    "rmsea.scaled": 0,
+    "rmsea.ci.lower.scaled": 0,
+    "rmsea.ci.upper.scaled": 0.00953637276105014,
+    "srmr": 0.0122010219904051
+  },
+  "mc_reps": 300,
+  "propensity_classes": 5,
+  "r_version": "R version 4.6.1 (2026-06-24)",
+  "packages": {
+    "survey": "4.5",
+    "lavaan": "0.7.4",
+    "psych": "2.6.5"
+  },
+  "sentiment": {
+    "outcome": "sentiment",
+    "estimate": 0.253714057081997,
+    "se": 0.00811507245523472,
+    "lower": 0.237808807337803,
+    "upper": 0.26961930682619,
+    "deff": 1.65450512154307
+  },
+  "sentiment_by_residency": [
+    {
+      "outcome": "sentiment",
+      "group": "residency",
+      "level": "Domestic",
+      "estimate": 0.257627568066044,
+      "se": 0.00865782841009026,
+      "lower": 0.24065853619794,
+      "upper": 0.274596599934149,
+      "deff": 1.64160354694987
+    },
+    {
+      "outcome": "sentiment",
+      "group": "residency",
+      "level": "International",
+      "estimate": 0.236382097712003,
+      "se": 0.021756149191564,
+      "lower": 0.193740828854258,
+      "upper": 0.279023366569749,
+      "deff": 1.56251480835218
+    }
+  ]
+}

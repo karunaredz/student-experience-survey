@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# Simulated data are regenerated from a fixed seed by `ses simulate`.
+data/*
+!data/.gitkeep
+
+# OS and editors
+.DS_Store
+.vscode/
+.idea/
+.positron/

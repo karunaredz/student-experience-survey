@@ -1,0 +1,11 @@
+{
+  "comments": 1701,
+  "vocabulary": 130,
+  "k": 8,
+  "true_topics": 7,
+  "adjusted_rand_index": 0.5794627365625025,
+  "normalised_mutual_information": 0.6290967533874149,
+  "purity": 0.8159905937683716,
+  "sentiment_used": "survey",
+  "mean_dominant_share": 0.77717628737302
+}

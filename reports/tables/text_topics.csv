@@ -1,0 +1,9 @@
+topic,name,top_words,comments,main_true_topic,purity
+topic_help_support,"help, support, advisers","help, support, advis, servic, ask, repli, student, counsel",210,support,0.9714285714285714
+topic_workload_leav,"workload, leaves, time","workload, leav, time, week, deadlin, read, assess, fine",312,workload,0.9711538461538461
+topic_feel_belong,"feel, belong, outside","feel, belong, outsid, communiti, welcom, day, class, real",188,belonging,0.9202127659574468
+topic_onlin_learn,"online, learning, platform","onlin, learn, platform, page, class, set, miss, use",178,online,0.6910112359550562
+topic_campus_lab,"campus, labs, facilities","campus, lab, facil, space, excel, comput, wifi, park",206,facilities,0.7669902912621359
+topic_lectur_teach,"lectures, teaching, follow","lectur, teach, follow, explain, content, easi, great, staff",208,teaching,0.8509615384615384
+topic_assign_mark,"assignments, marking, feedback","assign, mark, feedback, clear, need, came, number, exam",206,assessment,0.6456310679611651
+topic_friend_studi,"friends, study, make","friend, studi, make, new, hard, student, meet, peopl",193,belonging,0.6062176165803109
